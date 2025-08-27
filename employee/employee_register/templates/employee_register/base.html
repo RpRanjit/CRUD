@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Register</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+  <style>
+    body {
+      background: linear-gradient(to right, #f8f9fa, #e9ecef);
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.9rem; /* smaller font size */
+    }
+
+    .hero-section {
+      background: rgba(224, 223, 223, 0.7); /* transparent white */
+      border-radius: 12px;
+      padding: 2rem;
+      margin-top: 3rem;
+      backdrop-filter: blur(10px); /* glass effect */
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .hero-section h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #0d6efd;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-section p {
+      font-size: 0.85rem;
+      color: #495057;
+      margin-bottom: 1.2rem;
+    }
+
+    hr {
+      opacity: 0.15;
+    }
+
+    footer {
+      text-align: center;
+      padding: 0.8rem;
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      color: #6c757d;
+    }
+
+    /* Subtle hover effect for content inside */
+    .hero-section:hover {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      transition: box-shadow 0.3s ease;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="col-lg-7 col-md-9 mx-auto">
+    <div class="hero-section text-center shadow-sm">
+      <h1><i class="fa-solid fa-users me-2"></i>Employee Register</h1>
+      <p class="fst-italic">Minimal Django CRUD Project with Bootstrap 5</p>
+      <hr>
+      {% block content %}{% endblock content %}
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; {{ now|date:"Y" }} Employee Management System | Made with 
+     <i class="fa-solid fa-heart text-danger"></i> & Django</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
